@@ -1,0 +1,12 @@
+# File di sistema e temporanei
+.DS_Store
+Thumbs.db
+
+# File locali e pesanti di Mosquitto e Node-RED (ovunque si trovino)
+**/mosquitto/log/
+**/mosquitto_data/
+**/data/node_modules/
+**/data/.config*.json
+**/data/.config*.json.backup
+**/data/*.backup
+**/data/flows_cred.json
