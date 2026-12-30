@@ -2,7 +2,7 @@ from machine import ADC, Pin
 import time
 
 
-class AIR_QUALITY:
+class AIR_QUALITY():
 
     def __init__(self, pin):
         self.adc = ADC(Pin(pin))
